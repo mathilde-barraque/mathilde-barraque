@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title">
+  <title id="title">Mathilde Barraque — animated profile banner</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#090812"/><stop offset="1" stop-color="#271131"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#674268" stroke-width=".6"/>
+    </pattern>
+    <clipPath id="type"><rect class="reveal" x="68" y="92" width="742" height="74"/></clipPath>
+    <style>
+      @keyframes type { from { width: 0 } to { width: 742px } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: no-preference) {
+        .glitch { animation: shift 7s infinite } @keyframes shift { 0%,88%,91%,100% { transform:translateX(0) } 89% { transform:translateX(6px) } 90% { transform:translateX(-4px) } } .reveal { animation: type 2s steps(17,end) both }
+        .cursor { animation: blink 1.2s step-end 3 2s }
+      }
+    </style>
+  </defs>
+  <rect width="960" height="264" rx="14" fill="url(#sky)"/>
+  <rect x="14" y="14" width="932" height="236" rx="5" fill="url(#grid)" stroke="#784b80"/>
+  <circle cx="112" cy="9" r="1" fill="#efb4ff" opacity=".65"/><circle cx="880" cy="192" r="1" fill="#efb4ff" opacity=".65"/><circle cx="564" cy="21" r="1" fill="#efb4ff" opacity=".65"/><circle cx="903" cy="204" r="1" fill="#efb4ff" opacity=".65"/><circle cx="903" cy="24" r="1" fill="#efb4ff" opacity=".65"/><circle cx="419" cy="30" r="1" fill="#efb4ff" opacity=".65"/><circle cx="585" cy="18" r="1" fill="#efb4ff" opacity=".65"/><circle cx="593" cy="0" r="1" fill="#efb4ff" opacity=".65"/><circle cx="343" cy="3" r="1" fill="#efb4ff" opacity=".65"/><circle cx="648" cy="18" r="1" fill="#efb4ff" opacity=".65"/><circle cx="612" cy="9" r="1" fill="#efb4ff" opacity=".65"/><circle cx="952" cy="213" r="1" fill="#efb4ff" opacity=".65"/><circle cx="605" cy="33" r="1" fill="#efb4ff" opacity=".65"/><circle cx="535" cy="3" r="1" fill="#efb4ff" opacity=".65"/><circle cx="876" cy="192" r="1" fill="#efb4ff" opacity=".65"/><circle cx="463" cy="3" r="1" fill="#efb4ff" opacity=".65"/><circle cx="530" cy="3" r="1" fill="#efb4ff" opacity=".65"/><g font-family="monospace">
+    <text x="68" y="72" font-size="16" fill="#ff85cd" letter-spacing="3">KEDGE BUSINESS SCHOOL</text>
+    <g clip-path="url(#type)" font-weight="bold" font-size="66">
+      <text class="glitch" x="70" y="155" textLength="738" lengthAdjust="spacingAndGlyphs" fill="#f740ad">MATHILDE BARRAQUE</text>
+      <text x="68" y="152" textLength="738" lengthAdjust="spacingAndGlyphs" fill="#fff0ff">MATHILDE BARRAQUE</text>
+    </g>
+    <path class="cursor" d="M820 152h30" stroke="#ff85cd" stroke-width="7"/>
+    <text x="68" y="205" font-size="18" fill="#e1cce9">@mathilde-barraque</text>
+  </g>
+  <path d="M747 199h102m6 0h12m6 0h6" stroke="#b476ff" stroke-width="3"/>
+</svg>
