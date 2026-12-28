@@ -1,41 +1,35 @@
-![Mathilde Barraque · KEDGE Business School](assets/banner.svg)
+![Mathilde Barraque, KEDGE Business School, over a neon city skyline](assets/poster.gif)
 
-![A cartographer watches rain cross a neon city from her rooftop workstation](assets/night-shift.gif)
+I’m Mathilde. At KEDGE Business School, I explore entrepreneurship and innovation through agentic AI, sales automation and geospatial intelligence.
 
-## At the intersection of business and spatial intelligence
+[![Geomatic Factory · Python. AI agents build geospatial data pipelines from written specifications.](assets/geomatic.svg)](https://github.com/mathilde-barraque/geomatic-factory)
 
-I’m Mathilde Barraque. At KEDGE Business School, I explore entrepreneurship and innovation through two questions: where can an AI agent help a sales team, and how can geographic data help people make decisions?
-
-![Animated circuit divider](assets/divider.svg)
-
-## Project directory
-
-| Project | Inside the repository |
-| --- | --- |
-| [**Geomatic Factory**](https://github.com/mathilde-barraque/geomatic-factory) | **Geospatial intelligence · Python**<br>AI agents turn written specifications into geospatial data pipelines. |
-| [**IA-Agentique**](https://github.com/mathilde-barraque/IA-Agentique) | **Sales automation · JavaScript**<br>A gift recommendation MVP pairs an advisory agent with human review and sales tracking. |
+[![IA-Agentique · JavaScript. A gift recommendation MVP with human review and sales tracking.](assets/agentique.svg)](https://github.com/mathilde-barraque/IA-Agentique)
 
 ![Python, JavaScript and GitHub Actions](assets/stack.svg)
 
-![Animated circuit divider](assets/divider.svg)
+![Neon circuit divider](assets/divider.svg)
 
-## Contribution observatory
+## Contribution arcade
 
-![Isometric calendar with animated towers and personal activity records](assets/terrain.svg)
-
-Each tile represents a day. Taller towers mark busier days on a logarithmic scale. The trophies track personal records within the displayed year.
-
-### Snake run
-
-![A neon snake traverses the contribution calendar, with total contributions and active days](assets/activity.svg)
+![Snake run with annual contributions and active days](assets/activity.svg)
 
 <details>
-<summary><strong>Launch the survey rover</strong></summary>
+<summary>Explore the 3D terrain and personal records</summary>
 
-![A crystalline rover patrols each week of the same calendar](assets/arcade.svg)
+![Isometric daily calendar with peak day, best week and longest streak](assets/terrain.svg)
+
+Tower height follows daily activity on a logarithmic scale.
 
 </details>
 
-![Twinkling stars over a synthwave horizon](assets/horizon.gif)
+<details>
+<summary>Launch the survey rover</summary>
+
+![Neon rover traversing the weekly contribution grid](assets/arcade.svg)
+
+</details>
+
+![Stars over a synthwave horizon](assets/horizon.gif)
 
 ![Profile views](https://komarev.com/ghpvc/?username=mathilde-barraque&label=Profile%20views&color=672b91&style=flat)
