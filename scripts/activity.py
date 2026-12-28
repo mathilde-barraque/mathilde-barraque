@@ -8,11 +8,14 @@ response = subprocess.check_output(["gh", "api", "graphql", "-f", "query=" + que
 calendar = json.loads(response)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 weeks = calendar["weeks"]
 days = [d for week in weeks for d in week["contributionDays"]]
-colors = ["#231831", "#543078", "#8241b2", "#b75cd6", "#fc85c6"]
+colors = ["#302037", "#79557f", "#ad78b4", "#eb9bd2", "#ffd1e7"]
 base = ['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226">',
         '<rect width="960" height="226" rx="14" fill="#100c19"/>',
-        '<g font-family="monospace" fill="#f3e7ff">',
-        f'<text x="32" y="39" font-size="21">{calendar["totalContributions"]:,} contributions</text>',
+        '<g transform="translate(46 32)" fill="#ffb6d9" stroke="#dc83b4" stroke-width="1.5">'
+        '<path d="M0 0Q-19 -19 -18 -3Q-20 13 -2 4L-8 16L0 12L4 17L5 4Q22 14 19 -3Q20 -18 2 -1Z"/>'
+        '<circle r="4" fill="#ffe5f2"/></g>',
+        '<g font-family="system-ui,sans-serif" fill="#ffdaef">',
+        f'<text x="80" y="39" font-size="21">{calendar["totalContributions"]:,} contributions in the last year</text>',
         f'<text x="928" y="38" text-anchor="end" font-size="15">{sum(d["contributionCount"] > 0 for d in days)} active days</text>',
         f'<text x="32" y="204" font-size="13" fill="#c6aecf">{days[0]["date"]}  /  {days[-1]["date"]}</text></g>']
 route = []
@@ -21,7 +24,7 @@ for i, week in enumerate(weeks):
     for day in week["contributionDays"]:
         x, y = 33 + i * 17, 61 + day["weekday"] * 17
         level = min(4, day["contributionCount"].bit_length())
-        base.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"/>')
+        base.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="5" fill="{colors[level]}"/>')
         column.append((x + 6.5, y + 6.5))
     route.extend(reversed(column) if i % 2 else column)
 for arcade in (False, True):

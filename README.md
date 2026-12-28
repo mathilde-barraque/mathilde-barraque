@@ -10,9 +10,11 @@ I’m Mathilde. At KEDGE Business School, I explore entrepreneurship and innovat
 
 ![Neon circuit divider](assets/divider.svg)
 
-## Contribution arcade
+<a id="contribution-arcade"></a>
 
-![Snake run with annual contributions and active days](assets/activity.svg)
+## 🎀 Contribution activity ୨୧
+
+![Pastel contribution calendar with a ribbon, a neon snake and the annual contribution count](assets/activity.svg)
 
 <details>
 <summary>Explore the 3D terrain and personal records</summary>
