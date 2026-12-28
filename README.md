@@ -1,28 +1,41 @@
-<picture><img src="assets/banner.svg" width="100%" alt="Mathilde Barraque | KEDGE Business School"></picture>
+![Mathilde Barraque · KEDGE Business School](assets/banner.svg)
 
-I’m Mathilde. At KEDGE Business School, my interests span entrepreneurship and innovation. I explore how agentic AI can automate sales workflows and how geospatial analysis can turn a location question into a data pipeline.
+![A cartographer watches rain cross a neon city from her rooftop workstation](assets/night-shift.gif)
 
-### Selected projects
+## At the intersection of business and spatial intelligence
 
-**Geomatic Factory** · `Python`  
-AI agents build geospatial data pipelines from written specifications.
+I’m Mathilde Barraque. At KEDGE Business School, I explore entrepreneurship and innovation through two questions: where can an AI agent help a sales team, and how can geographic data help people make decisions?
 
-**IA-Agentique** · `JavaScript`  
-A gift recommendation MVP that combines an advisory agent, human review and sales tracking.
+![Animated circuit divider](assets/divider.svg)
 
-![Python](https://img.shields.io/badge/Python-21132F?style=flat&logo=python&logoColor=D9B6FF) ![JavaScript](https://img.shields.io/badge/JavaScript-21132F?style=flat&logo=javascript&logoColor=FF99D1)
+## Project directory
 
-### GitHub activity
+| Project | Inside the repository |
+| --- | --- |
+| [**Geomatic Factory**](https://github.com/mathilde-barraque/geomatic-factory) | **Geospatial intelligence · Python**<br>AI agents turn written specifications into geospatial data pipelines. |
+| [**IA-Agentique**](https://github.com/mathilde-barraque/IA-Agentique) | **Sales automation · JavaScript**<br>A gift recommendation MVP pairs an advisory agent with human review and sales tracking. |
 
-![Contribution statistics and animated contribution calendar for the past year](assets/activity.svg)
+![Python, JavaScript and GitHub Actions](assets/stack.svg)
+
+![Animated circuit divider](assets/divider.svg)
+
+## Contribution observatory
+
+![Isometric calendar with animated towers and personal activity records](assets/terrain.svg)
+
+Each tile represents a day. Taller towers mark busier days on a logarithmic scale. The trophies track personal records within the displayed year.
+
+### Snake run
+
+![A neon snake traverses the contribution calendar, with total contributions and active days](assets/activity.svg)
 
 <details>
-<summary>Explore the arcade view</summary>
+<summary><strong>Launch the survey rover</strong></summary>
 
-![A neon survey rover traces a route across my contribution calendar](assets/arcade.svg)
+![A crystalline rover patrols each week of the same calendar](assets/arcade.svg)
 
 </details>
 
-![Animated synthwave horizon](assets/horizon.gif)
+![Twinkling stars over a synthwave horizon](assets/horizon.gif)
 
 ![Profile views](https://komarev.com/ghpvc/?username=mathilde-barraque&label=Profile%20views&color=672b91&style=flat)
